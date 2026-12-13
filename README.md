@@ -1,5 +1,7 @@
 # Smart Test Runner
 
+[![Smart Test Selection & Prioritization CI](https://github.com/ageevprunich/smart-test-runner/actions/workflows/ci.yml/badge.svg)](https://github.com/ageevprunich/smart-test-runner/actions/workflows/ci.yml)
+
 Система динамічної селекції (RTS) та пріоритизації (TCP) автоматизованих тестів у процесах CI/CD на основі аналізу змін кодової бази (`git diff`), статичної складності коду (McCabe / AST) та моделі машинного навчання **LightGBM**.
 
 Розроблено в межах магістерської кваліфікаційної роботи (КНУ імені Тараса Шевченка, Факультет інформаційних технологій, 2026).
